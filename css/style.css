@@ -39,6 +39,7 @@ button {
     letter-spacing: -0.02em;
 }
 
+
 /* #endregion common */
 
 /* #region header */
@@ -162,27 +163,67 @@ button {
 
 }
 
-.descr, .sensation-descr {
+.page-sensation .descr {
     text-align: center;
 }
 
 .sensation-list {
-
-}
-
-.sensation-list-item {
-
-}
-
-.sensation-subtitle {
     font-weight: 600;
     font-size: 14px;
     line-height: 1.28571;
     letter-spacing: -0.02em;
     text-transform: uppercase;
+
+}
+
+.sensation-item-chocolate {
+    background-color: #fd9222;
+}
+
+.sensation-item-nuts {
+    background-color: #1e1823;
+}
+
+.sensation-item {
+    background-color: #fff;
+}
+/* #endregion section */
+
+/* #region made */
+
+.page-made {
+
+}
+
+.made-subtitle {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.33;
+}
+
+.made-list {
+
+}
+
+.made-list-item {
+
+}
+
+/* #endregion made */
+
+/* #region feedback */
+
+.page-feedback {
+
+}
+
+.feedback-list {
+
+}
+
+.feedback-list-item {
+
 }
 
 
-
-
-/* #endregion section */
+/* #endregion feedback */
