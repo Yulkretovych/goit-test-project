@@ -1,0 +1,188 @@
+/* font-family: "Montserrat",sans-serif; */
+
+/* #region common */
+body {
+    font-family: "Montserrat", sans-serif;
+    color: #111;
+    background-color: #fafafa;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style-type: none;
+}
+
+button {
+    cursor: pointer;
+    color: inherit;
+}
+
+.section-title {
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    text-align: center;
+} 
+
+.accent-orange {
+    color: #fd9222;
+}
+
+.descr {
+    font-size: 14px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+/* #endregion common */
+
+/* #region header */
+
+.logo {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.11;
+    letter-spacing: -0.03em;
+}
+
+.accent-italic {
+    font-style: italic;
+}
+
+.nav-list {
+    
+}
+
+.nav-list-item {
+
+}
+
+.nav-item-link {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.14286;
+    letter-spacing: -0.02em;
+}
+
+.nav-item-link:hover,
+.nav-item-link:focus {
+    color: #FD9222;
+}
+
+.social-list {
+
+}
+
+.social-list-item {
+
+}
+
+.social-item-link {
+
+}
+
+/* #endregion header */
+
+/* #region hero */
+
+.page-hero {
+    background-color: #fcf1e0;
+}
+
+.hero-title {
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 1.21;
+    letter-spacing: -0.03em;
+    color: #fff;
+}
+
+.hero-list {
+    
+}
+
+.hero-list-item {
+
+}
+
+.hero-item-link {
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+}
+
+.hero-scroll-link {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    color: #fff;
+
+}
+
+/* #endregion hero */
+
+/* #region benefits */
+
+.page-benefits{
+    background-color: #1e1823;
+}
+
+.benefits-list {
+
+}
+
+.benefits-list-item {
+
+}
+
+.benefits-subtitle {
+    font-weight: 600;
+    font-size: 18px;
+    color: #fff;
+}
+
+.benefits-descr {
+    font-size: 14px;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.7);
+
+}
+
+/* #endregion benefits */
+
+/* #region sensation */
+
+.page-sensation {
+
+}
+
+.descr, .sensation-descr {
+    text-align: center;
+}
+
+.sensation-list {
+
+}
+
+.sensation-list-item {
+
+}
+
+.sensation-subtitle {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.28571;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+}
+
+
+
+
+/* #endregion section */
